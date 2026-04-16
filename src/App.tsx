@@ -32,13 +32,13 @@ const Navbar = () => {
           </div>
           
           <div className="hidden md:flex items-center gap-10">
-            <a href="#about" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">About</a>
-            <a href="#classes" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Classes</a>
-            <a href="#schedule" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Schedule</a>
-            <a href="#trainers" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Trainers</a>
-            <a href="#membership" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Membership</a>
+            <a href="#about" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Giới thiệu</a>
+            <a href="#classes" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Lớp học</a>
+            <a href="#schedule" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Lịch tập</a>
+            <a href="#calculator" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Công cụ</a>
+            <a href="#membership" className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 hover:text-brand transition-colors">Hội viên</a>
             <button className="px-6 py-2.5 bg-brand text-white text-[11px] font-bold uppercase tracking-widest rounded-full hover:opacity-90 transition-all">
-              Join Now
+              Tham gia ngay
             </button>
           </div>
 
@@ -57,13 +57,13 @@ const Navbar = () => {
           animate={{ opacity: 1, y: 0 }}
           className="md:hidden bg-white border-b border-zinc-100 px-4 pt-2 pb-8 space-y-4"
         >
-          <a href="#about" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">About</a>
-          <a href="#classes" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Classes</a>
-          <a href="#schedule" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Schedule</a>
-          <a href="#trainers" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Trainers</a>
-          <a href="#membership" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Membership</a>
+          <a href="#about" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Giới thiệu</a>
+          <a href="#classes" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Lớp học</a>
+          <a href="#schedule" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Lịch tập</a>
+          <a href="#calculator" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Công cụ</a>
+          <a href="#membership" className="block text-sm font-bold uppercase tracking-widest text-zinc-500">Hội viên</a>
           <button className="w-full py-4 bg-brand text-white font-bold uppercase tracking-widest rounded-xl">
-            Join Now
+            Tham gia ngay
           </button>
         </motion.div>
       )}
@@ -91,22 +91,22 @@ const Hero = () => {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <span className="inline-block px-4 py-1.5 bg-zinc-100 text-zinc-500 text-[10px] font-bold uppercase tracking-[0.2em] rounded-full mb-8">
-              Premium Fitness Studio
+              Phòng tập Fitness Cao cấp
             </span>
             <h1 className="text-6xl md:text-8xl font-display font-bold text-brand leading-[1.05] tracking-tight mb-8">
-              Elevate your <br />
-              <span className="text-zinc-300 italic">Movement.</span>
+              Nâng tầm <br />
+              <span className="text-zinc-300 italic">Chuyển động.</span>
             </h1>
             <p className="text-lg text-zinc-500 mb-10 max-w-lg leading-relaxed">
-              trungntgym is a minimalist space dedicated to high-performance training and holistic wellness. Experience fitness refined.
+              trungntgym là không gian tối giản dành cho tập luyện hiệu suất cao và sức khỏe toàn diện. Trải nghiệm sự tinh tế trong thể hình.
             </p>
             <div className="flex flex-col sm:flex-row items-center gap-4">
               <button className="w-full sm:w-auto px-10 py-4 bg-brand text-white font-bold uppercase tracking-widest rounded-full hover:opacity-90 transition-all flex items-center justify-center gap-3 group">
-                Get Started
+                Bắt đầu ngay
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
               <button className="w-full sm:w-auto px-10 py-4 bg-white text-brand font-bold uppercase tracking-widest border border-zinc-200 rounded-full hover:bg-zinc-50 transition-all">
-                Explore Classes
+                Khám phá lớp học
               </button>
             </div>
           </motion.div>
@@ -132,7 +132,7 @@ const Hero = () => {
                   <Activity className="w-6 h-6 text-brand" />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Active Members</p>
+                  <p className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Hội viên hoạt động</p>
                   <p className="text-xl font-bold text-brand">1,200+</p>
                 </div>
               </div>
@@ -149,10 +149,10 @@ const Hero = () => {
 
 const Stats = () => {
   const stats = [
-    { label: "Modern Equipment", value: "150+" },
-    { label: "Expert Coaches", value: "25+" },
-    { label: "Weekly Classes", value: "80+" },
-    { label: "Studio Space", value: "2k m²" }
+    { label: "Thiết bị hiện đại", value: "150+" },
+    { label: "HLV Chuyên gia", value: "25+" },
+    { label: "Lớp học hàng tuần", value: "80+" },
+    { label: "Diện tích phòng", value: "2k m²" }
   ];
 
   return (
@@ -175,23 +175,23 @@ const Services = () => {
   const services = [
     {
       icon: <Dumbbell className="w-6 h-6" />,
-      title: "Strength Training",
-      desc: "Curated equipment for functional and traditional lifting."
+      title: "Tập luyện sức mạnh",
+      desc: "Thiết bị chọn lọc cho tập luyện chức năng và nâng tạ truyền thống."
     },
     {
       icon: <Activity className="w-6 h-6" />,
-      title: "Cardio & Flow",
-      desc: "Premium machines and dedicated space for yoga and mobility."
+      title: "Cardio & Linh hoạt",
+      desc: "Máy móc cao cấp và không gian riêng cho yoga và vận động linh hoạt."
     },
     {
       icon: <Users className="w-6 h-6" />,
-      title: "Community Sessions",
-      desc: "Small group classes designed for connection and results."
+      title: "Buổi tập cộng đồng",
+      desc: "Các lớp học nhóm nhỏ được thiết kế để kết nối và đạt kết quả."
     },
     {
       icon: <Zap className="w-6 h-6" />,
-      title: "Personal Coaching",
-      desc: "Data-driven approach to help you reach your peak potential."
+      title: "Huấn luyện cá nhân",
+      desc: "Tiếp cận dựa trên dữ liệu để giúp bạn đạt được tiềm năng tối đa."
     }
   ];
 
@@ -210,13 +210,13 @@ const Services = () => {
             </div>
           </div>
           <div className="order-1 lg:order-2">
-            <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">The Studio</span>
+            <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Phòng tập</span>
             <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight mb-10 leading-tight">
-              Minimalist space. <br />
-              Maximum <span className="text-zinc-300 italic">Results.</span>
+              Không gian tối giản. <br />
+              Kết quả <span className="text-zinc-300 italic">Tối đa.</span>
             </h2>
             <p className="text-zinc-500 text-lg mb-12 leading-relaxed">
-              At trungntgym, we believe in removing the noise. Our studio is designed to provide a focused environment where you can connect with your body and push your limits.
+              Tại trungntgym, chúng tôi tin vào việc loại bỏ những tạp âm. Phòng tập của chúng tôi được thiết kế để cung cấp một môi trường tập trung, nơi bạn có thể kết nối với cơ thể và vượt qua giới hạn của chính mình.
             </p>
             <div className="grid sm:grid-cols-2 gap-10">
               {services.map((service, index) => (
@@ -238,10 +238,10 @@ const Services = () => {
 
 const Classes = () => {
   const classes = [
-    { name: "Power Hour", time: "07:00 AM", level: "Advanced", img: "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=2069&auto=format&fit=crop" },
-    { name: "Zen Flow", time: "09:00 AM", level: "All Levels", img: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2020&auto=format&fit=crop" },
-    { name: "HIIT Core", time: "05:00 PM", level: "Intermediate", img: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=2070&auto=format&fit=crop" },
-    { name: "Strength Lab", time: "06:30 PM", level: "Advanced", img: "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=2070&auto=format&fit=crop" }
+    { name: "Giờ cao điểm", time: "07:00 AM", level: "Nâng cao", img: "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=2069&auto=format&fit=crop" },
+    { name: "Zen Flow", time: "09:00 AM", level: "Mọi cấp độ", img: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2020&auto=format&fit=crop" },
+    { name: "HIIT Core", time: "05:00 PM", level: "Trung cấp", img: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=2070&auto=format&fit=crop" },
+    { name: "Strength Lab", time: "06:30 PM", level: "Nâng cao", img: "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=2070&auto=format&fit=crop" }
   ];
 
   return (
@@ -249,13 +249,13 @@ const Classes = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
           <div className="max-w-2xl">
-            <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Our Classes</span>
+            <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Lớp học của chúng tôi</span>
             <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight leading-tight">
-              Curated <span className="text-zinc-300 italic">Sessions.</span>
+              Các buổi tập <span className="text-zinc-300 italic">Chọn lọc.</span>
             </h2>
           </div>
           <button className="text-[10px] font-bold uppercase tracking-[0.2em] border-b border-brand pb-2 hover:text-zinc-400 hover:border-zinc-400 transition-all">
-            Full Schedule
+            Lịch trình đầy đủ
           </button>
         </div>
 
@@ -290,80 +290,80 @@ const WorkoutSchedule = () => {
 
   const schedule = [
     {
-      day: "Monday",
-      focus: "Chest & Triceps",
+      day: "Thứ Hai",
+      focus: "Ngực & Tay sau",
       exercises: [
-        { name: "Flat Bench Press", sets: "4", reps: "8-10" },
-        { name: "Incline Dumbbell Press", sets: "3", reps: "10-12" },
-        { name: "Cable Chest Flys", sets: "3", reps: "15" },
-        { name: "Tricep Rope Pushdowns", sets: "4", reps: "12-15" },
-        { name: "Dips (Weighted)", sets: "3", reps: "Failure" }
+        { name: "Đẩy ngực tạ đòn", sets: "4", reps: "8-10" },
+        { name: "Đẩy ngực trên tạ đơn", sets: "3", reps: "10-12" },
+        { name: "Ép ngực cáp", sets: "3", reps: "15" },
+        { name: "Kéo cáp tay sau", sets: "4", reps: "12-15" },
+        { name: "Xà kép (có tạ)", sets: "3", reps: "Đến khi mỏi" }
       ]
     },
     {
-      day: "Tuesday",
-      focus: "Back & Biceps",
+      day: "Thứ Ba",
+      focus: "Lưng & Tay trước",
       exercises: [
         { name: "Deadlifts", sets: "3", reps: "5" },
-        { name: "Pull-Ups", sets: "4", reps: "8-10" },
-        { name: "Bent Over Rows", sets: "3", reps: "10-12" },
-        { name: "Barbell Curls", sets: "4", reps: "10" },
-        { name: "Hammer Curls", sets: "3", reps: "12" }
+        { name: "Hít xà", sets: "4", reps: "8-10" },
+        { name: "Kéo tạ đòn gập người", sets: "3", reps: "10-12" },
+        { name: "Cuốn tạ đòn tay trước", sets: "4", reps: "10" },
+        { name: "Cuốn tạ đơn búa", sets: "3", reps: "12" }
       ]
     },
     {
-      day: "Wednesday",
-      focus: "Legs & Calves",
+      day: "Thứ Tư",
+      focus: "Chân & Bắp chân",
       exercises: [
-        { name: "Barbell Squats", sets: "4", reps: "6-8" },
-        { name: "Leg Press", sets: "3", reps: "12-15" },
-        { name: "Leg Extensions", sets: "3", reps: "15" },
-        { name: "Hamstring Curls", sets: "3", reps: "15" },
-        { name: "Standing Calf Raises", sets: "4", reps: "20" }
+        { name: "Gánh tạ đòn (Squats)", sets: "4", reps: "6-8" },
+        { name: "Đạp giá (Leg Press)", sets: "3", reps: "12-15" },
+        { name: "Đá đùi trước", sets: "3", reps: "15" },
+        { name: "Móc đùi sau", sets: "3", reps: "15" },
+        { name: "Nhón bắp chân đứng", sets: "4", reps: "20" }
       ]
     },
     {
-      day: "Thursday",
-      focus: "Shoulders & Abs",
+      day: "Thứ Năm",
+      focus: "Vai & Cơ bụng",
       exercises: [
-        { name: "Overhead Press", sets: "4", reps: "8-10" },
-        { name: "Lateral Raises", sets: "4", reps: "15-20" },
-        { name: "Front Raises", sets: "3", reps: "12" },
-        { name: "Hanging Leg Raises", sets: "4", reps: "15" },
-        { name: "Plank", sets: "3", reps: "60s" }
+        { name: "Đẩy vai tạ đòn", sets: "4", reps: "8-10" },
+        { name: "Dang tạ đơn sang ngang", sets: "4", reps: "15-20" },
+        { name: "Nâng tạ đơn phía trước", sets: "3", reps: "12" },
+        { name: "Đu xà nâng chân", sets: "4", reps: "15" },
+        { name: "Plank", sets: "3", reps: "60 giây" }
       ]
     },
     {
-      day: "Friday",
-      focus: "Arms & Cardio",
+      day: "Thứ Sáu",
+      focus: "Tay & Cardio",
       exercises: [
-        { name: "Close Grip Bench", sets: "3", reps: "10" },
-        { name: "Preacher Curls", sets: "3", reps: "12" },
-        { name: "Overhead Extension", sets: "3", reps: "12" },
-        { name: "Concentration Curls", sets: "3", reps: "12" },
-        { name: "HIIT Sprinting", sets: "1", reps: "15 min" }
+        { name: "Đẩy ngực hẹp tay", sets: "3", reps: "10" },
+        { name: "Cuốn tạ trên ghế dốc", sets: "3", reps: "12" },
+        { name: "Kéo cáp qua đầu", sets: "3", reps: "12" },
+        { name: "Cuốn tạ tập trung", sets: "3", reps: "12" },
+        { name: "Chạy nước rút HIIT", sets: "1", reps: "15 phút" }
       ]
     },
     {
-      day: "Saturday",
-      focus: "Full Body / Weak Points",
+      day: "Thứ Bảy",
+      focus: "Toàn thân / Nhóm cơ yếu",
       exercises: [
         { name: "Clean & Press", sets: "3", reps: "8" },
-        { name: "Lunges", sets: "3", reps: "12 per leg" },
-        { name: "Face Pulls", sets: "4", reps: "15" },
-        { name: "Farmer's Walk", sets: "3", reps: "40m" },
-        { name: "Battle Ropes", sets: "3", reps: "45s" }
+        { name: "Chùng chân (Lunges)", sets: "3", reps: "12 mỗi chân" },
+        { name: "Kéo dây thừng mặt", sets: "4", reps: "15" },
+        { name: "Đi bộ xách tạ", sets: "3", reps: "40m" },
+        { name: "Đập dây thừng", sets: "3", reps: "45 giây" }
       ]
     },
     {
-      day: "Sunday",
-      focus: "Rest & Recovery",
+      day: "Chủ Nhật",
+      focus: "Nghỉ ngơi & Phục hồi",
       exercises: [
-        { name: "Light Stretching", sets: "-", reps: "20 min" },
-        { name: "Foam Rolling", sets: "-", reps: "10 min" },
-        { name: "Walking", sets: "-", reps: "30 min" },
-        { name: "Hydration Focus", sets: "-", reps: "All Day" },
-        { name: "Sleep", sets: "-", reps: "8-10 Hours" }
+        { name: "Giãn cơ nhẹ nhàng", sets: "-", reps: "20 phút" },
+        { name: "Lăn bọt (Foam Rolling)", sets: "-", reps: "10 phút" },
+        { name: "Đi bộ nhẹ", sets: "-", reps: "30 phút" },
+        { name: "Bổ sung nước", sets: "-", reps: "Cả ngày" },
+        { name: "Ngủ đủ giấc", sets: "-", reps: "8-10 tiếng" }
       ]
     }
   ];
@@ -372,12 +372,12 @@ const WorkoutSchedule = () => {
     <section id="schedule" className="py-32 bg-beige/20 border-y border-zinc-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-20">
-          <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Training Program</span>
+          <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Chương trình tập luyện</span>
           <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight leading-tight mb-6">
-            Weekly <span className="text-zinc-300 italic">Routine.</span>
+            Lịch tập <span className="text-zinc-300 italic">Hàng tuần.</span>
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto text-[10px] uppercase tracking-[0.2em] font-bold">
-            A professional split designed for maximum hypertrophy and strength gains.
+            Một lộ trình chuyên nghiệp được thiết kế để tối đa hóa sự phát triển cơ bắp và sức mạnh.
           </p>
         </div>
 
@@ -392,7 +392,7 @@ const WorkoutSchedule = () => {
                   : "bg-white text-zinc-400 border border-zinc-100 hover:text-brand hover:border-brand"
               }`}
             >
-              {item.day.substring(0, 3)}
+              {item.day}
             </button>
           ))}
         </div>
@@ -414,8 +414,8 @@ const WorkoutSchedule = () => {
                     <h4 className="text-sm font-bold text-brand group-hover:text-zinc-400 transition-colors">{ex.name}</h4>
                   </div>
                   <div className="text-right">
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-300">{ex.sets} Sets</p>
-                    <p className="text-xs font-bold text-brand">{ex.reps} Reps</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-300">{ex.sets} Hiệp</p>
+                    <p className="text-xs font-bold text-brand">{ex.reps} Lần</p>
                   </div>
                 </div>
               ))}
@@ -447,24 +447,315 @@ const WorkoutSchedule = () => {
   );
 };
 
+const HealthCalculator = () => {
+  const [weight, setWeight] = useState("");
+  const [height, setHeight] = useState("");
+  const [age, setAge] = useState("");
+  const [gender, setGender] = useState("male");
+  const [activity, setActivity] = useState("1.2");
+  const [result, setResult] = useState<{ bmr: number; tdee: number } | null>(null);
+
+  const calculate = () => {
+    if (!weight || !height || !age) return;
+    
+    const w = parseFloat(weight);
+    const h = parseFloat(height);
+    const a = parseFloat(age);
+    const act = parseFloat(activity);
+
+    let bmr = 0;
+    if (gender === "male") {
+      bmr = 10 * w + 6.25 * h - 5 * a + 5;
+    } else {
+      bmr = 10 * w + 6.25 * h - 5 * a - 161;
+    }
+
+    const tdee = bmr * act;
+    setResult({ bmr: Math.round(bmr), tdee: Math.round(tdee) });
+  };
+
+  return (
+    <section id="calculator" className="py-32 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-24 items-center">
+          <div>
+            <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Công cụ sức khỏe</span>
+            <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight mb-10 leading-tight">
+              Tính toán <br />
+              <span className="text-zinc-300 italic">Chỉ số cơ thể.</span>
+            </h2>
+            <p className="text-zinc-500 text-lg mb-12 leading-relaxed">
+              Hiểu rõ BMR (Tỷ lệ trao đổi chất cơ bản) và TDEE (Tổng mức tiêu thụ năng lượng hàng ngày) là bước đầu tiên để quản lý cân nặng hiệu quả.
+            </p>
+            
+            <div className="space-y-6 bg-beige/20 p-8 rounded-[2rem] border border-zinc-100">
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Giới tính</label>
+                  <select 
+                    value={gender} 
+                    onChange={(e) => setGender(e.target.value)}
+                    className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                  >
+                    <option value="male">Nam</option>
+                    <option value="female">Nữ</option>
+                  </select>
+                </div>
+                <div>
+                  <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Tuổi</label>
+                  <input 
+                    type="number" 
+                    value={age} 
+                    onChange={(e) => setAge(e.target.value)}
+                    placeholder="25"
+                    className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                  />
+                </div>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Cân nặng (kg)</label>
+                  <input 
+                    type="number" 
+                    value={weight} 
+                    onChange={(e) => setWeight(e.target.value)}
+                    placeholder="70"
+                    className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Chiều cao (cm)</label>
+                  <input 
+                    type="number" 
+                    value={height} 
+                    onChange={(e) => setHeight(e.target.value)}
+                    placeholder="175"
+                    className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                  />
+                </div>
+              </div>
+              <div>
+                <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Mức độ vận động</label>
+                <select 
+                  value={activity} 
+                  onChange={(e) => setActivity(e.target.value)}
+                  className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                >
+                  <option value="1.2">Ít vận động (Văn phòng)</option>
+                  <option value="1.375">Vận động nhẹ (1-3 buổi/tuần)</option>
+                  <option value="1.55">Vận động vừa (3-5 buổi/tuần)</option>
+                  <option value="1.725">Vận động nặng (6-7 buổi/tuần)</option>
+                  <option value="1.9">Vận động rất nặng (Vận động viên)</option>
+                </select>
+              </div>
+              <button 
+                onClick={calculate}
+                className="w-full py-4 bg-brand text-white font-bold uppercase tracking-widest rounded-xl hover:opacity-90 transition-all"
+              >
+                Tính toán ngay
+              </button>
+            </div>
+          </div>
+
+          <div className="relative">
+            {result ? (
+              <motion.div 
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                className="bg-brand text-white p-12 rounded-[2.5rem] shadow-2xl"
+              >
+                <h3 className="text-2xl font-display font-bold mb-8 uppercase tracking-tight">Kết quả của bạn</h3>
+                <div className="space-y-8">
+                  <div className="border-b border-white/10 pb-6">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-white/40 mb-2">Chỉ số BMR</p>
+                    <p className="text-5xl font-display font-bold">{result.bmr} <span className="text-lg font-sans font-medium text-white/40">kcal/ngày</span></p>
+                    <p className="text-xs text-white/40 mt-2 italic">Năng lượng tối thiểu để duy trì sự sống.</p>
+                  </div>
+                  <div>
+                    <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-white/40 mb-2">Chỉ số TDEE</p>
+                    <p className="text-5xl font-display font-bold">{result.tdee} <span className="text-lg font-sans font-medium text-white/40">kcal/ngày</span></p>
+                    <p className="text-xs text-white/40 mt-2 italic">Năng lượng cần thiết cho mọi hoạt động hàng ngày.</p>
+                  </div>
+                </div>
+                <div className="mt-10 p-6 bg-white/5 rounded-2xl border border-white/10">
+                  <p className="text-xs leading-relaxed">
+                    <span className="font-bold text-white">Mẹo giảm cân:</span> Để giảm cân an toàn, hãy nạp ít hơn TDEE khoảng 300-500 kcal mỗi ngày.
+                  </p>
+                </div>
+              </motion.div>
+            ) : (
+              <div className="aspect-square bg-beige/20 rounded-[2.5rem] border border-dashed border-zinc-200 flex flex-center items-center justify-center p-12 text-center">
+                <div>
+                  <Activity className="w-12 h-12 text-zinc-200 mx-auto mb-6" />
+                  <p className="text-zinc-400 font-bold uppercase tracking-widest text-xs">Nhập thông tin để xem kết quả</p>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+const NutritionSection = () => {
+  const meals = [
+    {
+      time: "Bữa sáng",
+      title: "Yến mạch & Trái cây",
+      items: ["50g Yến mạch", "1 quả chuối", "1 muỗng Whey Protein", "Hạt hạnh nhân"],
+      calories: "450 kcal"
+    },
+    {
+      time: "Bữa trưa",
+      title: "Ức gà áp chảo",
+      items: ["150g Ức gà", "100g Gạo lứt", "Bông cải xanh luộc", "Salad dầu oliu"],
+      calories: "550 kcal"
+    },
+    {
+      time: "Bữa phụ",
+      title: "Sữa chua Hy Lạp",
+      items: ["1 hộp sữa chua", "Quả mọng (Dâu/Việt quất)", "Hạt chia"],
+      calories: "200 kcal"
+    },
+    {
+      time: "Bữa tối",
+      title: "Cá hồi nướng",
+      items: ["150g Cá hồi", "Măng tây nướng", "Khoai lang tím", "Rau xanh"],
+      calories: "500 kcal"
+    }
+  ];
+
+  return (
+    <section className="py-32 bg-[#fcfcf9]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-20">
+          <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Dinh dưỡng & Giảm cân</span>
+          <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight leading-tight mb-6">
+            Chế độ ăn <span className="text-zinc-300 italic">Mẫu.</span>
+          </h2>
+          <p className="text-zinc-500 max-w-2xl mx-auto text-sm leading-relaxed">
+            Dinh dưỡng chiếm 70% thành công. Dưới đây là thực đơn mẫu giúp bạn duy trì năng lượng và giảm mỡ hiệu quả.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {meals.map((meal, index) => (
+            <div key={index} className="bg-white p-8 rounded-[2rem] border border-zinc-100 shadow-sm hover:shadow-md transition-shadow">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-brand mb-4 block">{meal.time}</span>
+              <h4 className="text-lg font-display font-bold mb-6">{meal.title}</h4>
+              <ul className="space-y-3 mb-8">
+                {meal.items.map((item, i) => (
+                  <li key={i} className="text-xs text-zinc-400 flex items-center gap-2">
+                    <div className="w-1 h-1 bg-zinc-200 rounded-full" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <div className="pt-6 border-t border-zinc-50">
+                <p className="text-xs font-bold text-brand uppercase tracking-widest">{meal.calories}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-20 p-10 bg-beige/30 rounded-[2.5rem] border border-zinc-100">
+          <div className="grid lg:grid-cols-3 gap-12">
+            <div>
+              <h4 className="text-sm font-bold uppercase tracking-tight mb-4 text-brand">Nguyên tắc giảm cân</h4>
+              <p className="text-xs text-zinc-500 leading-relaxed">
+                Luôn duy trì trạng thái thâm hụt calo (Caloric Deficit). Ưu tiên thực phẩm giàu Protein để bảo vệ cơ bắp và tạo cảm giác no lâu.
+              </p>
+            </div>
+            <div>
+              <h4 className="text-sm font-bold uppercase tracking-tight mb-4 text-brand">Uống đủ nước</h4>
+              <p className="text-xs text-zinc-500 leading-relaxed">
+                Uống ít nhất 2-3 lít nước mỗi ngày. Nước giúp tăng cường trao đổi chất và hỗ trợ quá trình đào thải độc tố khi giảm mỡ.
+              </p>
+            </div>
+            <div>
+              <h4 className="text-sm font-bold uppercase tracking-tight mb-4 text-brand">Ngủ đủ giấc</h4>
+              <p className="text-xs text-zinc-500 leading-relaxed">
+                Giấc ngủ từ 7-8 tiếng là thời điểm cơ thể phục hồi và đốt mỡ hiệu quả nhất. Thiếu ngủ làm tăng hormone gây đói (Ghrelin).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+const RecoverySection = () => {
+  const techniques = [
+    { title: "Giãn cơ tĩnh (Static Stretching)", desc: "Giữ mỗi tư thế từ 20-30 giây để kéo dài sợi cơ và giảm căng thẳng sau tập." },
+    { title: "Lăn bọt (Foam Rolling)", desc: "Sử dụng con lăn để giải phóng các điểm nút thắt cơ (trigger points) và tăng lưu thông máu." },
+    { title: "Trị liệu nhiệt/lạnh", desc: "Tắm nước lạnh hoặc chườm đá để giảm viêm, hoặc tắm nước ấm để thư giãn cơ bắp." },
+    { title: "Vận động nhẹ (Active Recovery)", desc: "Đi bộ nhẹ nhàng hoặc bơi lội vào ngày nghỉ để duy trì sự linh hoạt." }
+  ];
+
+  return (
+    <section className="py-32 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-24 items-center">
+          <div className="relative">
+            <div className="aspect-video rounded-[2.5rem] overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2020&auto=format&fit=crop" 
+                alt="Recovery" 
+                className="w-full h-full object-cover"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+            <div className="absolute -top-6 -right-6 p-8 bg-brand text-white rounded-3xl shadow-xl">
+              <Activity className="w-8 h-8 mb-2" />
+              <p className="text-[10px] font-bold uppercase tracking-widest">Phục hồi hiệu quả</p>
+            </div>
+          </div>
+          <div>
+            <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Phục hồi & Trị liệu</span>
+            <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight mb-10 leading-tight">
+              Tối ưu hóa <br />
+              <span className="text-zinc-300 italic">Sự phục hồi.</span>
+            </h2>
+            <div className="space-y-8">
+              {techniques.map((tech, index) => (
+                <div key={index} className="flex gap-6">
+                  <div className="w-10 h-10 rounded-full bg-beige flex items-center justify-center shrink-0">
+                    <span className="text-xs font-bold text-brand">{index + 1}</span>
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-bold uppercase tracking-tight mb-2 text-brand">{tech.title}</h4>
+                    <p className="text-xs text-zinc-400 leading-relaxed">{tech.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
 const CTA = () => {
   return (
     <section id="membership" className="py-32 bg-white overflow-hidden relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="text-5xl md:text-8xl font-display font-bold text-brand tracking-tight mb-10 leading-tight">
-            Start your <br />
-            <span className="text-zinc-200 italic">Journey.</span>
+            Bắt đầu <br />
+            <span className="text-zinc-200 italic">Hành trình.</span>
           </h2>
           <p className="text-lg font-medium text-zinc-400 mb-12">
-            Join trungntgym today and experience a new standard of fitness.
+            Tham gia trungntgym ngay hôm nay và trải nghiệm tiêu chuẩn mới của thể hình.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button className="w-full sm:w-auto px-12 py-5 bg-brand text-white font-bold uppercase tracking-widest rounded-full hover:opacity-90 transition-all shadow-xl shadow-brand/10">
-              Get 7-Day Free Pass
+              Nhận thẻ tập thử 7 ngày
             </button>
             <button className="w-full sm:w-auto px-12 py-5 bg-white text-brand font-bold uppercase tracking-widest border border-zinc-200 rounded-full hover:bg-zinc-50 transition-all">
-              View Memberships
+              Xem các gói hội viên
             </button>
           </div>
         </div>
@@ -486,7 +777,7 @@ const Footer = () => {
               <span className="text-xl font-display font-bold tracking-tight lowercase">trungntgym</span>
             </div>
             <p className="text-zinc-400 text-sm leading-relaxed mb-8 max-w-xs">
-              A minimalist fitness studio dedicated to refined movement and peak performance.
+              Phòng tập tối giản dành cho chuyển động tinh tế và hiệu suất đỉnh cao.
             </p>
             <div className="flex gap-6">
               <a href="#" className="text-zinc-300 hover:text-brand transition-colors"><Instagram className="w-5 h-5" /></a>
@@ -496,17 +787,17 @@ const Footer = () => {
           </div>
           
           <div>
-            <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand mb-8">Quick Links</h4>
+            <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand mb-8">Liên kết nhanh</h4>
             <ul className="space-y-4 text-[11px] font-bold uppercase tracking-widest text-zinc-400">
-              <li><a href="#" className="hover:text-brand transition-colors">Our Story</a></li>
-              <li><a href="#" className="hover:text-brand transition-colors">Programs</a></li>
-              <li><a href="#" className="hover:text-brand transition-colors">Schedule</a></li>
-              <li><a href="#" className="hover:text-brand transition-colors">Coaching</a></li>
+              <li><a href="#" className="hover:text-brand transition-colors">Câu chuyện</a></li>
+              <li><a href="#" className="hover:text-brand transition-colors">Chương trình</a></li>
+              <li><a href="#" className="hover:text-brand transition-colors">Lịch tập</a></li>
+              <li><a href="#" className="hover:text-brand transition-colors">Huấn luyện</a></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand mb-8">Contact</h4>
+            <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand mb-8">Liên hệ</h4>
             <ul className="space-y-6 text-[11px] font-bold uppercase tracking-widest text-zinc-400">
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-brand shrink-0" />
@@ -518,14 +809,14 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Clock className="w-4 h-4 text-brand shrink-0" />
-                <span>Open 24/7 for Members</span>
+                <span>Mở cửa 24/7 cho hội viên</span>
               </li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand mb-8">Newsletter</h4>
-            <p className="text-[11px] text-zinc-400 mb-6">Join our community for wellness tips.</p>
+            <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand mb-8">Bản tin</h4>
+            <p className="text-[11px] text-zinc-400 mb-6">Tham gia cộng đồng để nhận mẹo sức khỏe.</p>
             <form className="flex">
               <input 
                 type="email" 
@@ -541,11 +832,11 @@ const Footer = () => {
         
         <div className="pt-12 border-t border-zinc-100 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-300">
-            © 2024 trungntgym. All rights reserved.
+            © 2024 trungntgym. Bảo lưu mọi quyền.
           </p>
           <div className="flex gap-8 text-[10px] font-bold uppercase tracking-widest text-zinc-300">
-            <a href="#" className="hover:text-brand transition-colors">Privacy</a>
-            <a href="#" className="hover:text-brand transition-colors">Terms</a>
+            <a href="#" className="hover:text-brand transition-colors">Bảo mật</a>
+            <a href="#" className="hover:text-brand transition-colors">Điều khoản</a>
           </div>
         </div>
       </div>
@@ -563,6 +854,9 @@ export default function App() {
         <Services />
         <Classes />
         <WorkoutSchedule />
+        <HealthCalculator />
+        <NutritionSection />
+        <RecoverySection />
         <CTA />
       </main>
       <Footer />
