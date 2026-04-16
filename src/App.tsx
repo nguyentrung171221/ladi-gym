@@ -453,7 +453,15 @@ const HealthCalculator = () => {
   const [age, setAge] = useState("");
   const [gender, setGender] = useState("male");
   const [activity, setActivity] = useState("1.2");
-  const [result, setResult] = useState<{ bmr: number; tdee: number } | null>(null);
+  const [goal, setGoal] = useState("maintain");
+  const [targetWeight, setTargetWeight] = useState("");
+  const [result, setResult] = useState<{ 
+    bmr: number; 
+    tdee: number; 
+    targetCalories: number;
+    dietAdvice: string;
+    trainingAdvice: string;
+  } | null>(null);
 
   const calculate = () => {
     if (!weight || !height || !age) return;
@@ -471,21 +479,45 @@ const HealthCalculator = () => {
     }
 
     const tdee = bmr * act;
-    setResult({ bmr: Math.round(bmr), tdee: Math.round(tdee) });
+    
+    let targetCalories = tdee;
+    let dietAdvice = "";
+    let trainingAdvice = "";
+
+    if (goal === "lose") {
+      targetCalories = tdee - 500;
+      dietAdvice = "Giảm 500 calo so với TDEE. Ưu tiên thực phẩm giàu protein (2g/kg trọng lượng) và chất xơ. Hạn chế tinh bột nhanh và đường.";
+      trainingAdvice = "Kết hợp tập tạ (3-4 buổi) để giữ cơ và Cardio (2-3 buổi) để đốt mỡ. Ưu tiên các bài tập phức hợp.";
+    } else if (goal === "gain") {
+      targetCalories = tdee + 400;
+      dietAdvice = "Tăng 400-500 calo so với TDEE. Bổ sung thêm tinh bột phức hợp (khoai tây, yến mạch) và chất béo tốt. Chia nhỏ thành 5-6 bữa ăn.";
+      trainingAdvice = "Tập trung vào tập tạ nặng (4-5 buổi). Hạn chế Cardio cường độ cao. Ưu tiên Squat, Deadlift và Bench Press.";
+    } else {
+      dietAdvice = "Duy trì lượng calo bằng TDEE. Ăn uống cân bằng các nhóm chất Macro (Đạm, Đường, Béo).";
+      trainingAdvice = "Tập luyện đều đặn 3-5 buổi/tuần để duy trì sức khỏe và vóc dáng hiện tại.";
+    }
+
+    setResult({ 
+      bmr: Math.round(bmr), 
+      tdee: Math.round(tdee), 
+      targetCalories: Math.round(targetCalories),
+      dietAdvice,
+      trainingAdvice
+    });
   };
 
   return (
     <section id="calculator" className="py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-24 items-center">
+        <div className="grid lg:grid-cols-2 gap-24 items-start">
           <div>
             <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-400 mb-6 block">Công cụ sức khỏe</span>
             <h2 className="text-4xl md:text-6xl font-display font-bold text-brand tracking-tight mb-10 leading-tight">
-              Tính toán <br />
-              <span className="text-zinc-300 italic">Chỉ số cơ thể.</span>
+              Lập kế hoạch <br />
+              <span className="text-zinc-300 italic">Mục tiêu.</span>
             </h2>
             <p className="text-zinc-500 text-lg mb-12 leading-relaxed">
-              Hiểu rõ BMR (Tỷ lệ trao đổi chất cơ bản) và TDEE (Tổng mức tiêu thụ năng lượng hàng ngày) là bước đầu tiên để quản lý cân nặng hiệu quả.
+              Nhập thông số của bạn và chọn mục tiêu mong muốn. Chúng tôi sẽ đưa ra lộ trình dinh dưỡng và tập luyện phù hợp nhất dành riêng cho bạn.
             </p>
             
             <div className="space-y-6 bg-beige/20 p-8 rounded-[2rem] border border-zinc-100">
@@ -534,6 +566,30 @@ const HealthCalculator = () => {
                   />
                 </div>
               </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Mục tiêu</label>
+                  <select 
+                    value={goal} 
+                    onChange={(e) => setGoal(e.target.value)}
+                    className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                  >
+                    <option value="lose">Giảm cân</option>
+                    <option value="maintain">Duy trì</option>
+                    <option value="gain">Tăng cân</option>
+                  </select>
+                </div>
+                <div>
+                  <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Cân nặng mong muốn</label>
+                  <input 
+                    type="number" 
+                    value={targetWeight} 
+                    onChange={(e) => setTargetWeight(e.target.value)}
+                    placeholder="65"
+                    className="w-full bg-white border border-zinc-100 rounded-xl px-4 py-3 text-xs font-bold focus:outline-none focus:border-brand"
+                  />
+                </div>
+              </div>
               <div>
                 <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-2">Mức độ vận động</label>
                 <select 
@@ -552,7 +608,7 @@ const HealthCalculator = () => {
                 onClick={calculate}
                 className="w-full py-4 bg-brand text-white font-bold uppercase tracking-widest rounded-xl hover:opacity-90 transition-all"
               >
-                Tính toán ngay
+                Tính toán & Lập kế hoạch
               </button>
             </div>
           </div>
@@ -562,32 +618,55 @@ const HealthCalculator = () => {
               <motion.div 
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
-                className="bg-brand text-white p-12 rounded-[2.5rem] shadow-2xl"
+                className="bg-brand text-white p-10 rounded-[2.5rem] shadow-2xl"
               >
-                <h3 className="text-2xl font-display font-bold mb-8 uppercase tracking-tight">Kết quả của bạn</h3>
-                <div className="space-y-8">
-                  <div className="border-b border-white/10 pb-6">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-white/40 mb-2">Chỉ số BMR</p>
-                    <p className="text-5xl font-display font-bold">{result.bmr} <span className="text-lg font-sans font-medium text-white/40">kcal/ngày</span></p>
-                    <p className="text-xs text-white/40 mt-2 italic">Năng lượng tối thiểu để duy trì sự sống.</p>
+                <h3 className="text-xl font-display font-bold mb-8 uppercase tracking-tight border-b border-white/10 pb-4">Kế hoạch dành cho bạn</h3>
+                
+                <div className="grid grid-cols-2 gap-6 mb-10">
+                  <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-white/40 mb-1">BMR</p>
+                    <p className="text-2xl font-display font-bold">{result.bmr} <span className="text-[10px] font-sans font-medium text-white/40">kcal</span></p>
                   </div>
-                  <div>
-                    <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-white/40 mb-2">Chỉ số TDEE</p>
-                    <p className="text-5xl font-display font-bold">{result.tdee} <span className="text-lg font-sans font-medium text-white/40">kcal/ngày</span></p>
-                    <p className="text-xs text-white/40 mt-2 italic">Năng lượng cần thiết cho mọi hoạt động hàng ngày.</p>
+                  <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-white/40 mb-1">TDEE</p>
+                    <p className="text-2xl font-display font-bold">{result.tdee} <span className="text-[10px] font-sans font-medium text-white/40">kcal</span></p>
                   </div>
                 </div>
-                <div className="mt-10 p-6 bg-white/5 rounded-2xl border border-white/10">
-                  <p className="text-xs leading-relaxed">
-                    <span className="font-bold text-white">Mẹo giảm cân:</span> Để giảm cân an toàn, hãy nạp ít hơn TDEE khoảng 300-500 kcal mỗi ngày.
+
+                <div className="mb-10 bg-white text-brand p-8 rounded-3xl">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-zinc-400 mb-2">Lượng calo mục tiêu</p>
+                  <p className="text-5xl font-display font-bold mb-2">{result.targetCalories} <span className="text-lg font-sans font-medium text-zinc-400">kcal/ngày</span></p>
+                  <p className="text-xs font-medium italic text-zinc-500">
+                    {goal === "lose" ? "Thâm hụt calo để giảm mỡ." : goal === "gain" ? "Dư thừa calo để tăng cơ." : "Duy trì vóc dáng hiện tại."}
                   </p>
+                </div>
+
+                <div className="space-y-6">
+                  <div className="flex gap-4">
+                    <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                      <Zap className="w-5 h-5 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xs font-bold uppercase tracking-widest mb-2">Chế độ ăn uống</h4>
+                      <p className="text-xs text-white/60 leading-relaxed">{result.dietAdvice}</p>
+                    </div>
+                  </div>
+                  <div className="flex gap-4">
+                    <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                      <Dumbbell className="w-5 h-5 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xs font-bold uppercase tracking-widest mb-2">Chế độ tập luyện</h4>
+                      <p className="text-xs text-white/60 leading-relaxed">{result.trainingAdvice}</p>
+                    </div>
+                  </div>
                 </div>
               </motion.div>
             ) : (
               <div className="aspect-square bg-beige/20 rounded-[2.5rem] border border-dashed border-zinc-200 flex flex-center items-center justify-center p-12 text-center">
                 <div>
                   <Activity className="w-12 h-12 text-zinc-200 mx-auto mb-6" />
-                  <p className="text-zinc-400 font-bold uppercase tracking-widest text-xs">Nhập thông tin để xem kết quả</p>
+                  <p className="text-zinc-400 font-bold uppercase tracking-widest text-xs">Nhập thông tin để nhận lộ trình</p>
                 </div>
               </div>
             )}
